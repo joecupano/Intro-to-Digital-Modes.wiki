@@ -1,14 +1,7 @@
 Amateur Radio Using Digital Modes
 =================================
 
-Updated 24 July 2018
-
-Thank You!
-----------
-
-Thank you to all those who attended the [Amateur Radio Using Digital Modes workshop](https://www.hope.net/workshops.html#-amateur-radio-using-digital-modes-) at [HOPE XII](https://xii.hope.net/). I hope the workshop met your expectation. I'm interested in hearing your feedback on what you liked, disliked, wanted to see more or less of, etc via [this short survey](https://goo.gl/forms/kXI8qvhOs0i4AKhr1) - no personal identifying info asked. If you would rather send me an EMAIL, my EMAIL address is noted further down this page.
-
-This page is now an archive of the workshop.
+This page is now an archive of a workshop.
 
 Abstract
 --------
